@@ -1,0 +1,24 @@
+{
+  "name": "ViralPulse AI — 爆点雷达与AI视频变现工作台",
+  "short_name": "ViralPulse AI",
+  "description": "统计国际与国内短视频爆点、AI视频工作流、提示词生成器与新手变现计算器",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

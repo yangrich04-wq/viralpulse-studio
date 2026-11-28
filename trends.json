@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-11-28T00:00:00Z",
+  "source": "ViralPulse Auto-Update Feed",
+  "trends": [
+    {
+      "id": "intl-finance",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "不露脸财经故事 & 经济纪录片",
+      "tag": "高 RPM 首选",
+      "beginnerScore": 4,
+      "profitScore": 5,
+      "whyViral": "欧美金融广告主出价最高，结合反常识数据与故事化旁白，兼顾长尾搜索与高 RPM。",
+      "hookFormula": "为什么 90% 的中产存不下钱？3 个从未被注意过的复利陷阱…",
+      "promptTemplate": "Cinematic dark minimalist financial documentary shot, glowing golden compound interest curve, floating data particles, 9:16, no subtitles.",
+      "videos": [
+        {
+          "title": "How I Created a $34,988/mo Faceless Finance Channel",
+          "channel": "E'Calm",
+          "url": "https://www.youtube.com/watch?v=EeV48PLUVzE"
+        }
+      ]
+    }
+  ]
+}
