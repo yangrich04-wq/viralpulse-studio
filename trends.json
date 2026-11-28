@@ -1,7 +1,136 @@
 {
-  "updatedAt": "2026-11-28T00:00:00Z",
-  "source": "ViralPulse Auto-Update Feed",
+  "updatedAt": "2026-11-28T12:19:23.736755+00:00",
+  "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-Ba1_XvyKDN8",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Sub Feed Is CHANGING…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Sub Feed Is CHANGING…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Sub Feed Is CHANGING…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/Ba1_XvyKDN8"
+        }
+      ]
+    },
+    {
+      "id": "auto-y434byQD4Zw",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "They Changed One Title and Got 250,000 Views",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by They Changed One Title and Got 250,000 Views, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "They Changed One Title and Got 250,000 Views",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=y434byQD4Zw"
+        }
+      ]
+    },
+    {
+      "id": "auto-yajhYq0ZJRc",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Payout Threshold Is DROPPING…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Payout Threshold Is DROPPING…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Payout Threshold Is DROPPING…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/yajhYq0ZJRc"
+        }
+      ]
+    },
+    {
+      "id": "auto-99F30uzI5aE",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Topview T1 vs. Seedance 2.5",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Topview T1 vs. Seedance 2.5, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Topview T1 vs. Seedance 2.5",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/99F30uzI5aE"
+        }
+      ]
+    },
+    {
+      "id": "auto-JfjV_vcQWqw",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Can AI Make a TikTok Ad From Product Photos?",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Can AI Make a TikTok Ad From Product Photos?, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Can AI Make a TikTok Ad From Product Photos?",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/JfjV_vcQWqw"
+        }
+      ]
+    },
+    {
+      "id": "auto-BvMoyRGPxHs",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Screenshot to Live Website in Seconds (No Terminal Required)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Screenshot to Live Website in Seconds (No Terminal Required), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Screenshot to Live Website in Seconds (No Terminal Required)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/BvMoyRGPxHs"
+        }
+      ]
+    },
     {
       "id": "intl-finance",
       "region": "intl",
