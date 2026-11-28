@@ -16,8 +16,59 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python3 scripts/fetch_trends.py
-      - run: |
+      - name: Fetch and update trends.json
+        run: |
+          python3 - << 'PY'
+          import json, os, urllib.request, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+
+          CHANNELS = [
+              {"name": "vidIQ", "id": "UCZLFu8bHbwtnIgWLg5UtINw", "region": "intl", "platforms": ["YouTube", "TikTok"], "tag": "国际算法风向"},
+              {"name": "AI Master", "id": "UC0yHbz4OxdQFwmVX2BBQqLg", "region": "intl", "platforms": ["YouTube"], "tag": "AI视频工具前沿"}
+          ]
+
+          auto_items = []
+          for ch in CHANNELS:
+              try:
+                  url = f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['id']}"
+                  req = urllib.request.Request(url, headers={"User-Agent": "ViralPulseBot/1.0"})
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      root = ET.fromstring(r.read())
+                  ns = {"a": "http://www.w3.org/2005/Atom"}
+                  for e in root.findall("a:entry", ns)[:3]:
+                      title = e.find("a:title", ns).text
+                      link = e.find("a:link", ns).attrib.get("href", "")
+                      vid = e.find("a:id", ns).text.split(":")[-1]
+                      auto_items.append({
+                          "id": f"auto-{vid}", "region": ch["region"], "platforms": ch["platforms"],
+                          "title": title, "tag": ch["tag"], "beginnerScore": 4, "profitScore": 4,
+                          "whyViral": f"来自 {ch['name']} 最新发布的热门视频（每日自动抓取）。",
+                          "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+                          "promptTemplate": f"Cinematic 9:16 vertical visual essay inspired by {title}, dark aesthetic, no subtitles.",
+                          "videos": [{"title": title, "channel": ch["name"], "url": link}]
+                      })
+              except Exception as err:
+                  print("Skip:", ch["name"], err)
+
+          existing = []
+          if os.path.exists("trends.json"):
+              try:
+                  existing = json.load(open("trends.json", encoding="utf-8")).get("trends", [])
+              except Exception:
+                  existing = []
+
+          seen, merged = set(), []
+          for it in auto_items + existing:
+              if it.get("id") not in seen:
+                  seen.add(it.get("id"))
+                  merged.append(it)
+
+          out = {"updatedAt": datetime.now(timezone.utc).isoformat(), "source": "GitHub Actions Auto-Update", "trends": merged[:30]}
+          json.dump(out, open("trends.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          print("Done! Total trends:", len(out["trends"]))
+          PY
+      - name: Commit trends.json
+        run: |
           git config --local user.email "action@github.com"
           git config --local user.name "ViralPulse AutoBot"
           git add trends.json
