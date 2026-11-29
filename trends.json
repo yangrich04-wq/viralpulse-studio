@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-11-28T12:19:37.006687+00:00",
+  "updatedAt": "2026-11-29T04:37:38.093956+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-KG3TBxgW4DQ",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "TV Views Are MULTIPLYING…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by TV Views Are MULTIPLYING…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "TV Views Are MULTIPLYING…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/KG3TBxgW4DQ"
+        }
+      ]
+    },
     {
       "id": "auto-Ba1_XvyKDN8",
       "region": "intl",
@@ -47,24 +69,44 @@
       ]
     },
     {
-      "id": "auto-yajhYq0ZJRc",
+      "id": "auto-DFuzGIBKwJw",
       "region": "intl",
       "platforms": [
-        "YouTube",
-        "TikTok"
+        "YouTube"
       ],
-      "title": "Payout Threshold Is DROPPING…",
-      "tag": "国际算法风向",
+      "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
+      "tag": "AI视频工具前沿",
       "beginnerScore": 4,
       "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Payout Threshold Is DROPPING…, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Use Claude Code for FREE (3 Ways That Actually Work), dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Payout Threshold Is DROPPING…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/yajhYq0ZJRc"
+          "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=DFuzGIBKwJw"
+        }
+      ]
+    },
+    {
+      "id": "auto-ir4Hbpcy2Z8",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=ir4Hbpcy2Z8"
         }
       ]
     },
@@ -86,6 +128,28 @@
           "title": "Topview T1 vs. Seedance 2.5",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/99F30uzI5aE"
+        }
+      ]
+    },
+    {
+      "id": "auto-yajhYq0ZJRc",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Payout Threshold Is DROPPING…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Payout Threshold Is DROPPING…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Payout Threshold Is DROPPING…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/yajhYq0ZJRc"
         }
       ]
     },
