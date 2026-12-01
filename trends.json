@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-11-30T05:07:56.830129+00:00",
+  "updatedAt": "2026-12-01T13:03:15.648276+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-6iQ00TMoHGw",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "X Is PAYING YouTubers…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by X Is PAYING YouTubers…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "X Is PAYING YouTubers…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/6iQ00TMoHGw"
+        }
+      ]
+    },
+    {
+      "id": "auto-bF5R7EEydmA",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "If I Started a YouTube Channel in 2027, I’d Do This",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by If I Started a YouTube Channel in 2027, I’d Do This, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "If I Started a YouTube Channel in 2027, I’d Do This",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=bF5R7EEydmA"
+        }
+      ]
+    },
     {
       "id": "auto-KG3TBxgW4DQ",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "TV Views Are MULTIPLYING…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/KG3TBxgW4DQ"
+        }
+      ]
+    },
+    {
+      "id": "auto-G4lq_E3CFLM",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 20 Mind-Blowing Ways to Use Claude Code in Real Life, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=G4lq_E3CFLM"
+        }
+      ]
+    },
+    {
+      "id": "auto-DFuzGIBKwJw",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Use Claude Code for FREE (3 Ways That Actually Work), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=DFuzGIBKwJw"
+        }
+      ]
+    },
+    {
+      "id": "auto-ir4Hbpcy2Z8",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=ir4Hbpcy2Z8"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "They Changed One Title and Got 250,000 Views",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=y434byQD4Zw"
-        }
-      ]
-    },
-    {
-      "id": "auto-DFuzGIBKwJw",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Use Claude Code for FREE (3 Ways That Actually Work), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=DFuzGIBKwJw"
-        }
-      ]
-    },
-    {
-      "id": "auto-ir4Hbpcy2Z8",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=ir4Hbpcy2Z8"
         }
       ]
     },
