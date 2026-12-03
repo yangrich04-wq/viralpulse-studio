@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-02T19:10:58.582623+00:00",
+  "updatedAt": "2026-12-03T22:50:21.762015+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-wZafTK2beog",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Shorts Monetization Is CHANGING in 2027…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/wZafTK2beog"
+        }
+      ]
+    },
+    {
+      "id": "auto-kUmynglPGCQ",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "How to get YouTube Recap 2026 (Even if it's not showing)",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to get YouTube Recap 2026 (Even if it's not showing), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to get YouTube Recap 2026 (Even if it's not showing)",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=kUmynglPGCQ"
+        }
+      ]
+    },
     {
       "id": "auto-0xCW6rSQICU",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=0xCW6rSQICU"
+        }
+      ]
+    },
+    {
+      "id": "auto-HRwHr_AWQIg",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "This $399 robot duck learned to walk in a simulator",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This $399 robot duck learned to walk in a simulator, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "This $399 robot duck learned to walk in a simulator",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/HRwHr_AWQIg"
+        }
+      ]
+    },
+    {
+      "id": "auto-f_n8uwLBtms",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=f_n8uwLBtms"
+        }
+      ]
+    },
+    {
+      "id": "auto-G4lq_E3CFLM",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 20 Mind-Blowing Ways to Use Claude Code in Real Life, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=G4lq_E3CFLM"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "This YouTube Update Is MUCH BIGGER Than You Think",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=dLfJT7Udrkk"
-        }
-      ]
-    },
-    {
-      "id": "auto-f_n8uwLBtms",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=f_n8uwLBtms"
-        }
-      ]
-    },
-    {
-      "id": "auto-G4lq_E3CFLM",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 20 Mind-Blowing Ways to Use Claude Code in Real Life, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=G4lq_E3CFLM"
         }
       ]
     },
