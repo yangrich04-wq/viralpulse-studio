@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-04T12:02:38.202956+00:00",
+  "updatedAt": "2026-12-05T05:12:44.745198+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-bvD0lY4GAx0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube Pay Is STOPPING If You Miss This…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Pay Is STOPPING If You Miss This…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube Pay Is STOPPING If You Miss This…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/bvD0lY4GAx0"
+        }
+      ]
+    },
+    {
+      "id": "auto-eKdCZx0lwoE",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Claude Motion Graphics: How to Get Pro Level Results Every Time",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Motion Graphics: How to Get Pro Level Results Every Time, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Motion Graphics: How to Get Pro Level Results Every Time",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=eKdCZx0lwoE"
+        }
+      ]
+    },
     {
       "id": "auto-wZafTK2beog",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/wZafTK2beog"
+        }
+      ]
+    },
+    {
+      "id": "auto-Yd7304lKnoY",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "His AI videos of GTA San Andreas get millions of views. Here's how to make one",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by His AI videos of GTA San Andreas get millions of views. Here's how to make one, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "His AI videos of GTA San Andreas get millions of views. Here's how to make one",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/Yd7304lKnoY"
+        }
+      ]
+    },
+    {
+      "id": "auto--pJ2iQ7L5gA",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Warren Buffett's last big warning was about AI scams",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Warren Buffett's last big warning was about AI scams, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Warren Buffett's last big warning was about AI scams",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/-pJ2iQ7L5gA"
+        }
+      ]
+    },
+    {
+      "id": "auto-pVAW3QRNlSw",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Nvidia's CEO admitted under oath that his AI chips are smuggled into China",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Nvidia's CEO admitted under oath that his AI chips are smuggled into China, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Nvidia's CEO admitted under oath that his AI chips are smuggled into China",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/pVAW3QRNlSw"
         }
       ]
     },
