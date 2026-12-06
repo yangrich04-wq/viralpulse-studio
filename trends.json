@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:12:44.745198+00:00",
+  "updatedAt": "2026-12-06T04:51:32.362655+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
     {
@@ -65,6 +65,69 @@
           "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/wZafTK2beog"
+        }
+      ]
+    },
+    {
+      "id": "auto-FHvN1AK_5BU",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "This robot copies your every move in 0.08 seconds",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This robot copies your every move in 0.08 seconds, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "This robot copies your every move in 0.08 seconds",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/FHvN1AK_5BU"
+        }
+      ]
+    },
+    {
+      "id": "auto-L7fu6yKA9qs",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "A senator mocked Nvidia's CEO to his face",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by A senator mocked Nvidia's CEO to his face, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "A senator mocked Nvidia's CEO to his face",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/L7fu6yKA9qs"
+        }
+      ]
+    },
+    {
+      "id": "auto-0MJ-IJ7CZrE",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=0MJ-IJ7CZrE"
         }
       ]
     },
