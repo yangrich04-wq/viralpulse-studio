@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:51:32.362655+00:00",
+  "updatedAt": "2026-12-07T05:12:15.107470+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
     {
@@ -65,6 +65,27 @@
           "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/wZafTK2beog"
+        }
+      ]
+    },
+    {
+      "id": "auto-Bn8KTbHqeXY",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
         }
       ]
     },
