@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-07T05:12:15.107470+00:00",
+  "updatedAt": "2026-12-08T09:00:34.081536+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-xQD5ZSc9Urw",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube Is PAYING Shorts Creators…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Is PAYING Shorts Creators…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube Is PAYING Shorts Creators…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/xQD5ZSc9Urw"
+        }
+      ]
+    },
+    {
+      "id": "auto-W0kmHtbINhw",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=W0kmHtbINhw"
+        }
+      ]
+    },
     {
       "id": "auto-bvD0lY4GAx0",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "YouTube Pay Is STOPPING If You Miss This…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/bvD0lY4GAx0"
+        }
+      ]
+    },
+    {
+      "id": "auto-Y8z-wGKZL1k",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Y8z-wGKZL1k"
+        }
+      ]
+    },
+    {
+      "id": "auto-Bn8KTbHqeXY",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
+        }
+      ]
+    },
+    {
+      "id": "auto-FHvN1AK_5BU",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "This robot copies your every move in 0.08 seconds",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This robot copies your every move in 0.08 seconds, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "This robot copies your every move in 0.08 seconds",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/shorts/FHvN1AK_5BU"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/wZafTK2beog"
-        }
-      ]
-    },
-    {
-      "id": "auto-Bn8KTbHqeXY",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
-        }
-      ]
-    },
-    {
-      "id": "auto-FHvN1AK_5BU",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "This robot copies your every move in 0.08 seconds",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This robot copies your every move in 0.08 seconds, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "This robot copies your every move in 0.08 seconds",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/FHvN1AK_5BU"
         }
       ]
     },
@@ -579,49 +644,6 @@
           "title": "Can AI Make a TikTok Ad From Product Photos?",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/JfjV_vcQWqw"
-        }
-      ]
-    },
-    {
-      "id": "auto-BvMoyRGPxHs",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Screenshot to Live Website in Seconds (No Terminal Required)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Screenshot to Live Website in Seconds (No Terminal Required), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Screenshot to Live Website in Seconds (No Terminal Required)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/BvMoyRGPxHs"
-        }
-      ]
-    },
-    {
-      "id": "intl-finance",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "不露脸财经故事 & 经济纪录片",
-      "tag": "高 RPM 首选",
-      "beginnerScore": 4,
-      "profitScore": 5,
-      "whyViral": "欧美金融广告主出价最高，结合反常识数据与故事化旁白，兼顾长尾搜索与高 RPM。",
-      "hookFormula": "为什么 90% 的中产存不下钱？3 个从未被注意过的复利陷阱…",
-      "promptTemplate": "Cinematic dark minimalist financial documentary shot, glowing golden compound interest curve, floating data particles, 9:16, no subtitles.",
-      "videos": [
-        {
-          "title": "How I Created a $34,988/mo Faceless Finance Channel",
-          "channel": "E'Calm",
-          "url": "https://www.youtube.com/watch?v=EeV48PLUVzE"
         }
       ]
     }
