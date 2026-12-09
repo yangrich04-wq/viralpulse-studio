@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-08T09:00:34.081536+00:00",
+  "updatedAt": "2026-12-09T08:34:43.171296+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-mNVBR_pnMlc",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=mNVBR_pnMlc"
+        }
+      ]
+    },
+    {
+      "id": "auto-IIRLJnv-D1I",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "How to ESCAPE YouTube Shorts View Jail",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to ESCAPE YouTube Shorts View Jail, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to ESCAPE YouTube Shorts View Jail",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/IIRLJnv-D1I"
+        }
+      ]
+    },
     {
       "id": "auto-xQD5ZSc9Urw",
       "region": "intl",
@@ -21,50 +65,6 @@
           "title": "YouTube Is PAYING Shorts Creators…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/xQD5ZSc9Urw"
-        }
-      ]
-    },
-    {
-      "id": "auto-W0kmHtbINhw",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=W0kmHtbINhw"
-        }
-      ]
-    },
-    {
-      "id": "auto-bvD0lY4GAx0",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "YouTube Pay Is STOPPING If You Miss This…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Pay Is STOPPING If You Miss This…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "YouTube Pay Is STOPPING If You Miss This…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/bvD0lY4GAx0"
         }
       ]
     },
@@ -128,6 +128,50 @@
           "title": "This robot copies your every move in 0.08 seconds",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/FHvN1AK_5BU"
+        }
+      ]
+    },
+    {
+      "id": "auto-W0kmHtbINhw",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "7 Signs Your Channel Is About to Blow Up (and 3 Signs That It Won't)",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=W0kmHtbINhw"
+        }
+      ]
+    },
+    {
+      "id": "auto-bvD0lY4GAx0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube Pay Is STOPPING If You Miss This…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Pay Is STOPPING If You Miss This…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube Pay Is STOPPING If You Miss This…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/bvD0lY4GAx0"
         }
       ]
     },
@@ -601,49 +645,6 @@
           "title": "Topview T1 vs. Seedance 2.5",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/99F30uzI5aE"
-        }
-      ]
-    },
-    {
-      "id": "auto-yajhYq0ZJRc",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "Payout Threshold Is DROPPING…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Payout Threshold Is DROPPING…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Payout Threshold Is DROPPING…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/yajhYq0ZJRc"
-        }
-      ]
-    },
-    {
-      "id": "auto-JfjV_vcQWqw",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Can AI Make a TikTok Ad From Product Photos?",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Can AI Make a TikTok Ad From Product Photos?, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Can AI Make a TikTok Ad From Product Photos?",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/JfjV_vcQWqw"
         }
       ]
     }
