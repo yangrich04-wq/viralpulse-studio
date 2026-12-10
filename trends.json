@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-09T08:34:43.171296+00:00",
+  "updatedAt": "2026-12-10T12:02:49.430542+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-gDvvOtFw8x0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-7Ax5QWvMw_c",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "MrBeast STOPPED Posting Full Videos on X…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by MrBeast STOPPED Posting Full Videos on X…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "MrBeast STOPPED Posting Full Videos on X…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/7Ax5QWvMw_c"
+        }
+      ]
+    },
     {
       "id": "auto-mNVBR_pnMlc",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=mNVBR_pnMlc"
+        }
+      ]
+    },
+    {
+      "id": "auto-5KWimZU7qVg",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build an AI App with ChatGPT (Vibe Coding Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=5KWimZU7qVg"
+        }
+      ]
+    },
+    {
+      "id": "auto-Y8z-wGKZL1k",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Y8z-wGKZL1k"
+        }
+      ]
+    },
+    {
+      "id": "auto-Bn8KTbHqeXY",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "YouTube Is PAYING Shorts Creators…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/xQD5ZSc9Urw"
-        }
-      ]
-    },
-    {
-      "id": "auto-Y8z-wGKZL1k",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=Y8z-wGKZL1k"
-        }
-      ]
-    },
-    {
-      "id": "auto-Bn8KTbHqeXY",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
         }
       ]
     },
@@ -580,71 +645,6 @@
           "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=ir4Hbpcy2Z8"
-        }
-      ]
-    },
-    {
-      "id": "auto-Ba1_XvyKDN8",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "Sub Feed Is CHANGING…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Sub Feed Is CHANGING…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Sub Feed Is CHANGING…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/Ba1_XvyKDN8"
-        }
-      ]
-    },
-    {
-      "id": "auto-y434byQD4Zw",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "They Changed One Title and Got 250,000 Views",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by They Changed One Title and Got 250,000 Views, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "They Changed One Title and Got 250,000 Views",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=y434byQD4Zw"
-        }
-      ]
-    },
-    {
-      "id": "auto-99F30uzI5aE",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Topview T1 vs. Seedance 2.5",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Topview T1 vs. Seedance 2.5, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Topview T1 vs. Seedance 2.5",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/99F30uzI5aE"
         }
       ]
     }
