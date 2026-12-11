@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:02:49.430542+00:00",
+  "updatedAt": "2026-12-11T12:49:06.741357+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
     {
@@ -21,6 +21,28 @@
           "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-UZDvUcMVGVM",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube Studio Just CHANGED…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Studio Just CHANGED…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube Studio Just CHANGED…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/UZDvUcMVGVM"
         }
       ]
     },
@@ -47,24 +69,23 @@
       ]
     },
     {
-      "id": "auto-mNVBR_pnMlc",
+      "id": "auto-FJc0xfuhFlg",
       "region": "intl",
       "platforms": [
-        "YouTube",
-        "TikTok"
+        "YouTube"
       ],
-      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
-      "tag": "国际算法风向",
+      "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
+      "tag": "AI视频工具前沿",
       "beginnerScore": 4,
       "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Make a Live Website with Claude Code (Full Tutorial), dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=mNVBR_pnMlc"
+          "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=FJc0xfuhFlg"
         }
       ]
     },
@@ -107,6 +128,28 @@
           "title": "Blender AI Modeling: How to Make 3D Models with AI (Full Tutorial)",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=Y8z-wGKZL1k"
+        }
+      ]
+    },
+    {
+      "id": "auto-mNVBR_pnMlc",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=mNVBR_pnMlc"
         }
       ]
     },
@@ -602,49 +645,6 @@
           "title": "If I Started a YouTube Channel in 2027, I’d Do This",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=bF5R7EEydmA"
-        }
-      ]
-    },
-    {
-      "id": "auto-KG3TBxgW4DQ",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "TV Views Are MULTIPLYING…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by TV Views Are MULTIPLYING…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "TV Views Are MULTIPLYING…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/KG3TBxgW4DQ"
-        }
-      ]
-    },
-    {
-      "id": "auto-ir4Hbpcy2Z8",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Create a Realistic Talking AI Avatar in 30 Seconds (HeyGen Avatar 6 Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=ir4Hbpcy2Z8"
         }
       ]
     }
