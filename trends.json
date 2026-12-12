@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-11T12:49:06.741357+00:00",
+  "updatedAt": "2026-12-12T12:58:48.965857+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-3BgiRPRW9x0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Big YouTubers Are IGNORING The Algorithm…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Big YouTubers Are IGNORING The Algorithm…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Big YouTubers Are IGNORING The Algorithm…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/3BgiRPRW9x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-R-mgRuTqmmE",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by ​Why Your Channel Stopped Growing (And How to Fix It), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=R-mgRuTqmmE"
+        }
+      ]
+    },
     {
       "id": "auto-gDvvOtFw8x0",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-7J8pd9QiiCA",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Claude Apps Tutorial: How to Build an App with Claude (No Code)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Apps Tutorial: How to Build an App with Claude (No Code), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Apps Tutorial: How to Build an App with Claude (No Code)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=7J8pd9QiiCA"
+        }
+      ]
+    },
+    {
+      "id": "auto-FJc0xfuhFlg",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Make a Live Website with Claude Code (Full Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=FJc0xfuhFlg"
+        }
+      ]
+    },
+    {
+      "id": "auto-5KWimZU7qVg",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build an AI App with ChatGPT (Vibe Coding Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=5KWimZU7qVg"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "MrBeast STOPPED Posting Full Videos on X…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/7Ax5QWvMw_c"
-        }
-      ]
-    },
-    {
-      "id": "auto-FJc0xfuhFlg",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Make a Live Website with Claude Code (Full Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=FJc0xfuhFlg"
-        }
-      ]
-    },
-    {
-      "id": "auto-5KWimZU7qVg",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build an AI App with ChatGPT (Vibe Coding Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Build an AI App with ChatGPT (Vibe Coding Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=5KWimZU7qVg"
         }
       ]
     },
@@ -580,71 +645,6 @@
           "title": "This YouTube Update Is MUCH BIGGER Than You Think",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=dLfJT7Udrkk"
-        }
-      ]
-    },
-    {
-      "id": "auto-DFuzGIBKwJw",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Use Claude Code for FREE (3 Ways That Actually Work), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=DFuzGIBKwJw"
-        }
-      ]
-    },
-    {
-      "id": "auto-6iQ00TMoHGw",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "X Is PAYING YouTubers…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by X Is PAYING YouTubers…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "X Is PAYING YouTubers…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/6iQ00TMoHGw"
-        }
-      ]
-    },
-    {
-      "id": "auto-bF5R7EEydmA",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "If I Started a YouTube Channel in 2027, I’d Do This",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by If I Started a YouTube Channel in 2027, I’d Do This, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "If I Started a YouTube Channel in 2027, I’d Do This",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=bF5R7EEydmA"
         }
       ]
     }
