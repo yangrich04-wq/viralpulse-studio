@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:58:48.965857+00:00",
+  "updatedAt": "2026-12-13T10:48:26.728357+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
     {
@@ -65,6 +65,27 @@
           "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-3Gev0WsDcXo",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=3Gev0WsDcXo"
         }
       ]
     },
@@ -623,28 +644,6 @@
           "title": "Do Shorts Count Towards YouTube Watch Hours?",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/GXkrp6LvB8M"
-        }
-      ]
-    },
-    {
-      "id": "auto-dLfJT7Udrkk",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "This YouTube Update Is MUCH BIGGER Than You Think",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This YouTube Update Is MUCH BIGGER Than You Think, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "This YouTube Update Is MUCH BIGGER Than You Think",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=dLfJT7Udrkk"
         }
       ]
     }
