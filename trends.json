@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-14T11:34:31.166821+00:00",
+  "updatedAt": "2026-12-15T17:38:31.003605+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
     {
-      "id": "auto-3BgiRPRW9x0",
+      "id": "auto-WyvUS8ff0-Y",
       "region": "intl",
       "platforms": [
         "YouTube",
         "TikTok"
       ],
-      "title": "Big YouTubers Are IGNORING The Algorithm…",
+      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
       "tag": "国际算法风向",
       "beginnerScore": 4,
       "profitScore": 4,
       "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Big YouTubers Are IGNORING The Algorithm…, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Big YouTubers Are IGNORING The Algorithm…",
+          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
           "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/3BgiRPRW9x0"
+          "url": "https://www.youtube.com/watch?v=WyvUS8ff0-Y"
         }
       ]
     },
     {
-      "id": "auto-R-mgRuTqmmE",
+      "id": "auto-5GsSo6JqdIw",
       "region": "intl",
       "platforms": [
         "YouTube",
         "TikTok"
       ],
-      "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+      "title": "YouTube Can REMOVE Your Monetization…",
       "tag": "国际算法风向",
       "beginnerScore": 4,
       "profitScore": 4,
       "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by ​Why Your Channel Stopped Growing (And How to Fix It), dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Can REMOVE Your Monetization…, dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+          "title": "YouTube Can REMOVE Your Monetization…",
           "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=R-mgRuTqmmE"
+          "url": "https://www.youtube.com/shorts/5GsSo6JqdIw"
         }
       ]
     },
     {
-      "id": "auto-gDvvOtFw8x0",
+      "id": "auto-OX4rhIhk-bg",
       "region": "intl",
       "platforms": [
         "YouTube",
         "TikTok"
       ],
-      "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+      "title": "It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube",
       "tag": "国际算法风向",
       "beginnerScore": 4,
       "profitScore": 4,
       "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube, dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+          "title": "It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube",
           "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
+          "url": "https://www.youtube.com/watch?v=OX4rhIhk-bg"
         }
       ]
     },
@@ -128,6 +128,72 @@
           "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=FJc0xfuhFlg"
+        }
+      ]
+    },
+    {
+      "id": "auto-3BgiRPRW9x0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Big YouTubers Are IGNORING The Algorithm…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Big YouTubers Are IGNORING The Algorithm…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Big YouTubers Are IGNORING The Algorithm…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/3BgiRPRW9x0"
+        }
+      ]
+    },
+    {
+      "id": "auto-R-mgRuTqmmE",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by ​Why Your Channel Stopped Growing (And How to Fix It), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "​Why Your Channel Stopped Growing (And How to Fix It)",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=R-mgRuTqmmE"
+        }
+      ]
+    },
+    {
+      "id": "auto-gDvvOtFw8x0",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Reviewing YOUR YouTube Channels (for FREE!) #RaceTo4K",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=gDvvOtFw8x0"
         }
       ]
     },
@@ -580,70 +646,6 @@
           "title": "This $399 robot duck learned to walk in a simulator",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/HRwHr_AWQIg"
-        }
-      ]
-    },
-    {
-      "id": "auto-f_n8uwLBtms",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=f_n8uwLBtms"
-        }
-      ]
-    },
-    {
-      "id": "auto-G4lq_E3CFLM",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 20 Mind-Blowing Ways to Use Claude Code in Real Life, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=G4lq_E3CFLM"
-        }
-      ]
-    },
-    {
-      "id": "auto-GXkrp6LvB8M",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "Do Shorts Count Towards YouTube Watch Hours?",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Do Shorts Count Towards YouTube Watch Hours?, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Do Shorts Count Towards YouTube Watch Hours?",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/GXkrp6LvB8M"
         }
       ]
     }
