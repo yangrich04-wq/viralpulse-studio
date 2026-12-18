@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-17T03:54:18.813462+00:00",
+  "updatedAt": "2026-12-18T03:12:27.988033+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-iau5pcR0KRs",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "His YouTube Pay JUMPED 50X…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by His YouTube Pay JUMPED 50X…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "His YouTube Pay JUMPED 50X…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/iau5pcR0KRs"
+        }
+      ]
+    },
     {
       "id": "auto-3aKGzUTD8mE",
       "region": "intl",
@@ -47,24 +69,44 @@
       ]
     },
     {
-      "id": "auto-WyvUS8ff0-Y",
+      "id": "auto-3AWLlp0uvO4",
       "region": "intl",
       "platforms": [
-        "YouTube",
-        "TikTok"
+        "YouTube"
       ],
-      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
-      "tag": "国际算法风向",
+      "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
       "beginnerScore": 4,
       "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro), dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=WyvUS8ff0-Y"
+          "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=3AWLlp0uvO4"
+        }
+      ]
+    },
+    {
+      "id": "auto-wb7XRRjLYnw",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=wb7XRRjLYnw"
         }
       ]
     },
@@ -86,6 +128,28 @@
           "title": "How to Build an App with AI for Your Business (Best AI App Builder)",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=P3edDfjNg4Y"
+        }
+      ]
+    },
+    {
+      "id": "auto-WyvUS8ff0-Y",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Live Q&A! Ask Us Anything!  Open Office Hour, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=WyvUS8ff0-Y"
         }
       ]
     },
@@ -584,69 +648,6 @@
           "title": "A senator mocked Nvidia's CEO to his face",
           "channel": "AI Master",
           "url": "https://www.youtube.com/shorts/L7fu6yKA9qs"
-        }
-      ]
-    },
-    {
-      "id": "auto-0MJ-IJ7CZrE",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "FULL Higgsfield AI Course for Beginners in 2027! (Become a PRO!)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=0MJ-IJ7CZrE"
-        }
-      ]
-    },
-    {
-      "id": "auto-Yd7304lKnoY",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "His AI videos of GTA San Andreas get millions of views. Here's how to make one",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by His AI videos of GTA San Andreas get millions of views. Here's how to make one, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "His AI videos of GTA San Andreas get millions of views. Here's how to make one",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/Yd7304lKnoY"
-        }
-      ]
-    },
-    {
-      "id": "auto--pJ2iQ7L5gA",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Warren Buffett's last big warning was about AI scams",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Warren Buffett's last big warning was about AI scams, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Warren Buffett's last big warning was about AI scams",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/-pJ2iQ7L5gA"
         }
       ]
     }
