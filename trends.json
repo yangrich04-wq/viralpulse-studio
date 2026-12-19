@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-18T03:12:27.988033+00:00",
+  "updatedAt": "2026-12-19T03:05:49.253080+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-FJogMTEa3Sc",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube's 4,000-Hour Rule Is ENDING…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube's 4,000-Hour Rule Is ENDING…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube's 4,000-Hour Rule Is ENDING…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/FJogMTEa3Sc"
+        }
+      ]
+    },
+    {
+      "id": "auto-jItXDeeK6DU",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Watch This BEFORE You Get Monetized",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Watch This BEFORE You Get Monetized, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Watch This BEFORE You Get Monetized",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=jItXDeeK6DU"
+        }
+      ]
+    },
     {
       "id": "auto-iau5pcR0KRs",
       "region": "intl",
@@ -21,6 +65,69 @@
           "title": "His YouTube Pay JUMPED 50X…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/iau5pcR0KRs"
+        }
+      ]
+    },
+    {
+      "id": "auto-SMTsruBmQ0w",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Best Video Editor for Beginners: 6 Editors, 8 Rounds, Same Footage",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Best Video Editor for Beginners: 6 Editors, 8 Rounds, Same Footage, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Best Video Editor for Beginners: 6 Editors, 8 Rounds, Same Footage",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=SMTsruBmQ0w"
+        }
+      ]
+    },
+    {
+      "id": "auto-3AWLlp0uvO4",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=3AWLlp0uvO4"
+        }
+      ]
+    },
+    {
+      "id": "auto-wb7XRRjLYnw",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=wb7XRRjLYnw"
         }
       ]
     },
@@ -65,48 +172,6 @@
           "title": "Old Videos Are STILL COUNTING for Monetization…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/7pZkEqPeB6Y"
-        }
-      ]
-    },
-    {
-      "id": "auto-3AWLlp0uvO4",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Amazon Ergo Tutorial: How to Use Amazon’s New AI Model (Beginner to Pro)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=3AWLlp0uvO4"
-        }
-      ]
-    },
-    {
-      "id": "auto-wb7XRRjLYnw",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "AI Clipping Tutorial: How to Turn Long Videos Into Shorts with AI",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=wb7XRRjLYnw"
         }
       ]
     },
@@ -583,71 +648,6 @@
           "title": "YouTube Pay Is STOPPING If You Miss This…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/bvD0lY4GAx0"
-        }
-      ]
-    },
-    {
-      "id": "auto-eKdCZx0lwoE",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "Claude Motion Graphics: How to Get Pro Level Results Every Time",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Motion Graphics: How to Get Pro Level Results Every Time, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Claude Motion Graphics: How to Get Pro Level Results Every Time",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=eKdCZx0lwoE"
-        }
-      ]
-    },
-    {
-      "id": "auto-wZafTK2beog",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Shorts Monetization Is CHANGING in 2027…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "YouTube Shorts Monetization Is CHANGING in 2027…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/wZafTK2beog"
-        }
-      ]
-    },
-    {
-      "id": "auto-L7fu6yKA9qs",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "A senator mocked Nvidia's CEO to his face",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by A senator mocked Nvidia's CEO to his face, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "A senator mocked Nvidia's CEO to his face",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/L7fu6yKA9qs"
         }
       ]
     }
