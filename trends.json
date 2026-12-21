@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-20T02:50:14.729636+00:00",
+  "updatedAt": "2026-12-21T03:07:32.348373+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-RuQkDWrUHIQ",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "How to Post GIFS in YouTube Comments",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Post GIFS in YouTube Comments, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Post GIFS in YouTube Comments",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=RuQkDWrUHIQ"
+        }
+      ]
+    },
     {
       "id": "auto-S76WJ4U6jy0",
       "region": "intl",
@@ -47,24 +69,23 @@
       ]
     },
     {
-      "id": "auto-jItXDeeK6DU",
+      "id": "auto-Wx1-rpAErzc",
       "region": "intl",
       "platforms": [
-        "YouTube",
-        "TikTok"
+        "YouTube"
       ],
-      "title": "Watch This BEFORE You Get Monetized",
-      "tag": "国际算法风向",
+      "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
+      "tag": "AI视频工具前沿",
       "beginnerScore": 4,
       "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
       "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Watch This BEFORE You Get Monetized, dark aesthetic, no subtitles.",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Video Editing Tutorial: How to Edit Video with Claude AI, dark aesthetic, no subtitles.",
       "videos": [
         {
-          "title": "Watch This BEFORE You Get Monetized",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=jItXDeeK6DU"
+          "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Wx1-rpAErzc"
         }
       ]
     },
@@ -107,6 +128,28 @@
           "title": "Best Video Editor for Beginners: 6 Editors, 8 Rounds, Same Footage",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=SMTsruBmQ0w"
+        }
+      ]
+    },
+    {
+      "id": "auto-jItXDeeK6DU",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "Watch This BEFORE You Get Monetized",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Watch This BEFORE You Get Monetized, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Watch This BEFORE You Get Monetized",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=jItXDeeK6DU"
         }
       ]
     },
@@ -604,49 +647,6 @@
           "title": "How to ESCAPE YouTube Shorts View Jail",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/IIRLJnv-D1I"
-        }
-      ]
-    },
-    {
-      "id": "auto-xQD5ZSc9Urw",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "YouTube Is PAYING Shorts Creators…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Is PAYING Shorts Creators…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "YouTube Is PAYING Shorts Creators…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/xQD5ZSc9Urw"
-        }
-      ]
-    },
-    {
-      "id": "auto-FHvN1AK_5BU",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "This robot copies your every move in 0.08 seconds",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by This robot copies your every move in 0.08 seconds, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "This robot copies your every move in 0.08 seconds",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/shorts/FHvN1AK_5BU"
         }
       ]
     }
