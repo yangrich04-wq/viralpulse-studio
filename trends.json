@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-21T03:07:32.348373+00:00",
+  "updatedAt": "2026-12-22T04:51:34.347726+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-Lk2YTHbz-pg",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "GoHighLevel Tutorial for Beginners: How to Set Up & Use HighLevel in 2027",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by GoHighLevel Tutorial for Beginners: How to Set Up & Use HighLevel in 2027, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "GoHighLevel Tutorial for Beginners: How to Set Up & Use HighLevel in 2027",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Lk2YTHbz-pg"
+        }
+      ]
+    },
+    {
+      "id": "auto-Wx1-rpAErzc",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Video Editing Tutorial: How to Edit Video with Claude AI, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=Wx1-rpAErzc"
+        }
+      ]
+    },
+    {
+      "id": "auto-U2GyAwVtpfM",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=U2GyAwVtpfM"
+        }
+      ]
+    },
     {
       "id": "auto-RuQkDWrUHIQ",
       "region": "intl",
@@ -65,48 +128,6 @@
           "title": "YouTube's 4,000-Hour Rule Is ENDING…",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/shorts/FJogMTEa3Sc"
-        }
-      ]
-    },
-    {
-      "id": "auto-Wx1-rpAErzc",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Video Editing Tutorial: How to Edit Video with Claude AI, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Claude Video Editing Tutorial: How to Edit Video with Claude AI",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=Wx1-rpAErzc"
-        }
-      ]
-    },
-    {
-      "id": "auto-U2GyAwVtpfM",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Gemini Tasks Tutorial: How to Use Google’s FREE AI Agent (Beginner to Pro)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=U2GyAwVtpfM"
         }
       ]
     },
@@ -625,28 +646,6 @@
           "title": "Claude Artifacts Tutorial: How to Use Claude Artifacts (Beginner to Pro)",
           "channel": "AI Master",
           "url": "https://www.youtube.com/watch?v=Bn8KTbHqeXY"
-        }
-      ]
-    },
-    {
-      "id": "auto-IIRLJnv-D1I",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "How to ESCAPE YouTube Shorts View Jail",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to ESCAPE YouTube Shorts View Jail, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to ESCAPE YouTube Shorts View Jail",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/IIRLJnv-D1I"
         }
       ]
     }
