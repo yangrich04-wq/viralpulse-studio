@@ -1,7 +1,136 @@
 {
-  "updatedAt": "2026-12-29T05:16:58.068700+00:00",
+  "updatedAt": "2026-12-30T04:09:09.819975+00:00",
   "source": "GitHub Actions Auto-Update",
   "trends": [
+    {
+      "id": "auto-vY6WLntugNg",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "YouTube GIF Comments Are FINALLY Here!",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube GIF Comments Are FINALLY Here!, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "YouTube GIF Comments Are FINALLY Here!",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/vY6WLntugNg"
+        }
+      ]
+    },
+    {
+      "id": "auto-aapuxWF5nTA",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "24% of Your YouTube Pay Is WITHHELD If You Skip This…",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 24% of Your YouTube Pay Is WITHHELD If You Skip This…, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "24% of Your YouTube Pay Is WITHHELD If You Skip This…",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/shorts/aapuxWF5nTA"
+        }
+      ]
+    },
+    {
+      "id": "auto-Mn8hneO22dg",
+      "region": "intl",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "title": "If You Don't Understand Value, You Don't Understand How to Grow On YouTube",
+      "tag": "国际算法风向",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by If You Don't Understand Value, You Don't Understand How to Grow On YouTube, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "If You Don't Understand Value, You Don't Understand How to Grow On YouTube",
+          "channel": "vidIQ",
+          "url": "https://www.youtube.com/watch?v=Mn8hneO22dg"
+        }
+      ]
+    },
+    {
+      "id": "auto-YIDg25Uqw_Y",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Build a Full-Stack Website with AI (AI Website Builder Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Build a Full-Stack Website with AI (AI Website Builder Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Build a Full-Stack Website with AI (AI Website Builder Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=YIDg25Uqw_Y"
+        }
+      ]
+    },
+    {
+      "id": "auto-yqcHhbgYRlE",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "How to Use Claude Code With a Database (Claude MCP Tutorial)",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Use Claude Code With a Database (Claude MCP Tutorial), dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "How to Use Claude Code With a Database (Claude MCP Tutorial)",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=yqcHhbgYRlE"
+        }
+      ]
+    },
+    {
+      "id": "auto-XAhF6Ahrdlk",
+      "region": "intl",
+      "platforms": [
+        "YouTube"
+      ],
+      "title": "ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027",
+      "tag": "AI视频工具前沿",
+      "beginnerScore": 4,
+      "profitScore": 4,
+      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
+      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
+      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027, dark aesthetic, no subtitles.",
+      "videos": [
+        {
+          "title": "ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027",
+          "channel": "AI Master",
+          "url": "https://www.youtube.com/watch?v=XAhF6Ahrdlk"
+        }
+      ]
+    },
     {
       "id": "auto-WXVUuOHgXXA",
       "region": "intl",
@@ -517,135 +646,6 @@
           "title": "Live Q&A! Ask Us Anything!  Open Office Hour",
           "channel": "vidIQ",
           "url": "https://www.youtube.com/watch?v=WyvUS8ff0-Y"
-        }
-      ]
-    },
-    {
-      "id": "auto-3Gev0WsDcXo",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "MAGI-2 Tutorial: How to Make AI Videos for FREE (Seedance Alternative)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=3Gev0WsDcXo"
-        }
-      ]
-    },
-    {
-      "id": "auto-7J8pd9QiiCA",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "Claude Apps Tutorial: How to Build an App with Claude (No Code)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by Claude Apps Tutorial: How to Build an App with Claude (No Code), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "Claude Apps Tutorial: How to Build an App with Claude (No Code)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=7J8pd9QiiCA"
-        }
-      ]
-    },
-    {
-      "id": "auto-2Qvqsanlp78",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "8,000 Watch Hours Is Just 22 HOURS a Day…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by 8,000 Watch Hours Is Just 22 HOURS a Day…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "8,000 Watch Hours Is Just 22 HOURS a Day…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/2Qvqsanlp78"
-        }
-      ]
-    },
-    {
-      "id": "auto-FJc0xfuhFlg",
-      "region": "intl",
-      "platforms": [
-        "YouTube"
-      ],
-      "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
-      "tag": "AI视频工具前沿",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 AI Master 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by How to Make a Live Website with Claude Code (Full Tutorial), dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "How to Make a Live Website with Claude Code (Full Tutorial)",
-          "channel": "AI Master",
-          "url": "https://www.youtube.com/watch?v=FJc0xfuhFlg"
-        }
-      ]
-    },
-    {
-      "id": "auto-5GsSo6JqdIw",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "YouTube Can REMOVE Your Monetization…",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by YouTube Can REMOVE Your Monetization…, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "YouTube Can REMOVE Your Monetization…",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/shorts/5GsSo6JqdIw"
-        }
-      ]
-    },
-    {
-      "id": "auto-OX4rhIhk-bg",
-      "region": "intl",
-      "platforms": [
-        "YouTube",
-        "TikTok"
-      ],
-      "title": "It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube",
-      "tag": "国际算法风向",
-      "beginnerScore": 4,
-      "profitScore": 4,
-      "whyViral": "来自 vidIQ 最新发布的热门视频（每日自动抓取）。",
-      "hookFormula": "拆解最新视频前 3 秒开场，提炼反差观点做双语复刻。",
-      "promptTemplate": "Cinematic 9:16 vertical visual essay inspired by It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube, dark aesthetic, no subtitles.",
-      "videos": [
-        {
-          "title": "It’s Boring, But These 7 Habits Make You Dangerously Good at YouTube",
-          "channel": "vidIQ",
-          "url": "https://www.youtube.com/watch?v=OX4rhIhk-bg"
         }
       ]
     }
